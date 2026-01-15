@@ -1,0 +1,3 @@
+We currently validate software manually.
+Results are collected in Excel files and sent by email every Friday.
+This process is repetitive and often leads to inconsistencies.
